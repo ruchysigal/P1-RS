@@ -154,7 +154,7 @@ h2 {
   padding: 0.65rem 1.1rem;
   border: 0;
   border-radius: 999px;
-  background: #c83d70;
+  background: #de1367;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -162,7 +162,7 @@ h2 {
 }
 
 .btn:hover {
-  background: #a92c5c;
+  background: #b2225e;
 }
 
 .btn a {
@@ -226,7 +226,7 @@ form {
 
 .form-label {
   margin-top: 0.35rem;
-  color: #b2225e;
+  color: #512b3b;
   font-weight: 700;
 }
 
@@ -416,5 +416,9 @@ form .btn {
   nav ul {
     flex-direction: column;
     gap: 0.25rem;
+  }
+
+  .about-page .information {
+    grid-template-columns: 1fr;
   }
 }
