@@ -250,7 +250,7 @@ form .btn {
   background-color: #de1367;
 }
 form #email:invalid {
-  color: red;
+  color: rgb(130, 3, 3);
 }
 .about-page {
   width: 90%;
