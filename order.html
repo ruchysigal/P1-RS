@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img class="header-logo" src="images/logo.png" alt="Beauty" />
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+    <form>
+      <label class="form-label" for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label class="form-label" for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label class="form-label" for="product">Product:</label>
+      <select id="product" name="product" required>
+        <option value="">Select a product</option>
+        <option value="foundation">Foundation</option>
+        <option value="mascara">Mascara</option>
+        <option value="lipstick">Lipstick</option>
+      </select>
+
+      <label class="form-label" for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" required />
+
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+    <div class="footer">
+      <div>
+        <h3>Our Store</h3>
+        <p>Shamgar 27</p>
+        <p>Romema, Jerusalem</p>
+      </div>
+      <div>
+        <h3>Store Hours</h3>
+        <p>Sun-Thu: 10:00 AM - 6:00 PM</p>
+        <p>Fri: 10:00 AM - 1:00 PM</p>
+      </div>
+      <div>
+        <p>© 2024 Makeup Store. All Rights Reserved.</p>
+        <div class="social-links" aria-label="Social media">
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.tiktok.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+          >
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
