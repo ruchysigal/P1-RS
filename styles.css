@@ -249,6 +249,9 @@ form .btn {
   margin: 0.75rem 0 0;
   background-color: #de1367;
 }
+form #email:invalid {
+  color: red;
+}
 .about-page {
   width: 90%;
   max-width: 75rem;
